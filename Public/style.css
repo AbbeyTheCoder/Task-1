@@ -1,0 +1,27 @@
+html {
+  display: flex;
+  min-height: 100%;
+  justify-content: center;
+}
+
+body {
+  display: flex;
+  min-height: 100%;
+  justify-content: center;
+  align-items: center;
+
+  &.morning {
+    background-color: rgb(125, 210, 212);
+  }
+  &.afternoon {
+    background-color: rgb(230, 253, 17);
+  }
+  &.evening {
+    background-color: rgb(250, 104, 6);
+  }
+}
+
+p#device-msg {
+  font-size: small;
+  font-style: italic;
+}

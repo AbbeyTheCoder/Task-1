@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="/style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%=title %></title>
+  </head>
+
+  <!-- -->
+     <% 
+    //  Time of the day
+    const bgColor = hour < 12 ? 'morning' : hour < 16 ? 'afternoon' : 'evening';
+
+    // Check if the user agent string indicates a mobile device
+    function isMobile(userAgent) {
+      // Look for common mobile OS names or device types
+      const mobileRegex =
+        /Mobi|Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i;
+      return mobileRegex.test(userAgent);
+    }
+
+    if (isMobile(device)) {
+      deviceMsg= "You are using a Mobile Device";
+    } else {
+      deviceMsg = "You are using a Desktop Device";
+    }
+      %>
+
+    <!-- EMOJI LOGIC -->
+      <%
+        const emojis = ['😀', '😁', '😂', '🤣', '😃', '😄', '😅', '😆', '😉', '😊', '😋', '😎', '😍', '🥰', '🥳', '👻', '👽', '🤖', '🎃', '🎉', '🌟', '🌈', '🔥', '💖', '👍'];
+
+        // Gets a random emoji from the emojis array
+        function getRandomEmoji(arr) {
+            const randomIndex = Math.floor(Math.random() * arr.length);
+            return arr[randomIndex];
+        }
+
+        const emoji = getRandomEmoji(emojis);
+    %>
+
+
+  <body class=" <%= bgColor %>">
+    <!-- Page Content Wrapped -->
+    <div>
+        <h1><%= message %></h1>
+        <p id="device-msg"><%= deviceMsg %><p/>
+        <p><%=time%></p>
+        <p><%=day%></p>
+        <% if (bgColor == "morning") { %>
+        <h3>Good Morning! <%= emoji %></>
+        <% } else if (bgColor == "afternoon"){ %>
+        <h3>Good Afternoon! <%= emoji %></h3>
+        <% } else { %>
+        <h3>Good Evening! <%= emoji %></h3>
+        <% } %>
+    </div>
+    
+  </body>
+</html>
