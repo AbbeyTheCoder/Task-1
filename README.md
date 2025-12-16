@@ -7,9 +7,11 @@ The rendered page displays dynamic content such as the author’s name, current 
 
 ## Screenshots
 
-![Afternoon Page](Task 1/Screenshots/Afternoon.png)
-![Evening Page](Task 1/Screenshots/Evening.png)
-![Morning Page](Task 1/Screenshots/Morning.png)
+<img width="1288" height="599" alt="Afternoon" src="https://github.com/user-attachments/assets/5151ff8a-ca29-4ae6-9797-f5480d57a481" />
+
+<img width="318" height="546" alt="Evening" src="https://github.com/user-attachments/assets/f5c23b0e-6c14-46e6-849b-46a875e35f70" />
+
+<img width="1363" height="638" alt="Morning" src="https://github.com/user-attachments/assets/f4db376f-1fce-41ba-be70-02abaa6214c6" />
 
 ---
 
