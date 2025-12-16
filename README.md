@@ -5,6 +5,14 @@ The rendered page displays dynamic content such as the author’s name, current 
 
 ---
 
+## Screenshots
+
+![Afternoon Page](Task 1/Screenshots/Afternoon.png)
+![Evening Page](Task 1/Screenshots/Evening.png)
+![Morning Page](Task 1/Screenshots/Morning.png)
+
+---
+
 ## Features
 
 - **EJS templating** for server-side rendering
