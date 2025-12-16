@@ -34,7 +34,7 @@ The rendered page displays dynamic content such as the author’s name, current 
 ## Project Structure
 
 ```
-project-root/
+Task 1/
 │
 ├── Public/
 │   └── style.css
